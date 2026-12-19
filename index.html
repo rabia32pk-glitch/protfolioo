@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rabia Rani — Mobile App Engineer (Flutter &amp; Dart)</title>
+  <meta name="description" content="Portfolio of Rabia Rani, a Flutter Developer from Pakpattan, Pakistan building cross-platform Android & iOS apps with Flutter, Dart, Firebase, and Clean Architecture." />
+  <meta property="og:title" content="Rabia Rani — Mobile App Engineer" />
+  <meta property="og:description" content="Cross-platform mobile apps engineered with Flutter, Dart, Firebase, and Clean Architecture." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="nav-logo" href="#home" aria-label="Rabia Rani home">
+        <span class="brand-mark" aria-hidden="true">RR</span>
+        <span class="brand-text">
+          <span class="brand-name">Rabia Rani</span>
+          <span class="brand-sub">Flutter Engineer</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Overview</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-mobile-only">
+          <a href="cv/Rabia_Rani_CV.pdf" download="Rabia_Rani_CV.pdf" class="nav-cta-mobile">Download CV</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle light or dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cv-btn" href="cv/Rabia_Rani_CV.pdf" download="Rabia_Rani_CV.pdf">Download CV</a>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-meta-bar">
+            <span class="status-chip">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open for Mobile Engineering Roles</span>
+            </span>
+            <span class="mono-tag">Pakpattan, Pakistan</span>
+          </div>
+
+          <h1>
+            Designing &amp; shipping <span class="headline-accent">reliable mobile apps</span> with Flutter.
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Rabia Rani</strong> — Cross-platform Flutter &amp; Dart developer focused on clean architecture, bilingual RTL/LTR interfaces, and responsive Firebase-backed products built from concept to Play Store release.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              <span>Explore Case Studies</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+            <a class="icon-btn" href="https://github.com/rabia32pk-glitch" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-bento-stats" aria-label="Highlights">
+            <div class="stat-tile">
+              <span class="stat-label">Published App</span>
+              <strong class="stat-value">Soul Voice · Google Play</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Industry Experience</span>
+              <strong class="stat-value">6 Months · Innovexa Technologies</strong>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-label">Education</span>
+              <strong class="stat-value">BSCS · University of Sahiwal</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SELECTED WORK ===== -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / SELECTED WORK</span>
+          <h2>Production mobile apps built independently.</h2>
+          <p class="section-desc">End-to-end engineering spanning UI systems, state management, local storage, and cloud sync.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-featured reveal">
+            <div class="project-top">
+              <div class="project-head-row">
+                <div class="project-badges">
+                  <span class="badge badge-accent">Live on Google Play</span>
+                  <span class="badge">Bilingual RTL &amp; LTR</span>
+                </div>
+              </div>
+              <div class="project-brand-row">
+                <img class="project-app-icon" src="images/soul-voice-icon.jpg" alt="Soul Voice app icon" width="64" height="64" loading="lazy" />
+                <div class="project-heading">
+                  <h3>Soul Voice</h3>
+                  <p class="project-subtitle">Urdu &amp; English Quotes &amp; Personal Notes App</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                A bilingual quotes application featuring daily inspiration, mood-based discovery, and a personal notes workspace. Architected independently with Clean Architecture and responsive RTL/LTR typography.
+              </p>
+              <ul class="feature-list">
+                <li>Mood-filtered quotes rendered cleanly in Urdu (RTL) and English (LTR)</li>
+                <li>Personal notes section for saving reflections beside favorite quotes</li>
+                <li>Firebase integration and Clean Architecture for maintainable scaling</li>
+              </ul>
+            </div>
+
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used in Soul Voice">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Firebase</li>
+                <li>Clean Architecture</li>
+                <li>RTL / Urdu UI</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary" href="https://play.google.com/store/search?q=Soul%20Voice&c=apps" target="_blank" rel="noopener noreferrer">
+                  <span>View on Google Play</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-head-row">
+                <div class="project-badges">
+                  <span class="badge badge-warm">Productivity Utility</span>
+                </div>
+              </div>
+              <div class="project-brand-row">
+                <img class="project-app-icon" src="images/docvault-icon.jpg" alt="DocVault app icon" width="64" height="64" loading="lazy" />
+                <div class="project-heading">
+                  <h3>DocVault</h3>
+                  <p class="project-subtitle">PDF Creation &amp; Document Management Tool</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                A focused mobile utility for generating, organizing, and sharing PDF documents directly on-device. Streamlines photo-to-PDF conversion into a clean, fast workflow.
+              </p>
+              <ul class="feature-list">
+                <li>Fast image-to-PDF conversion workflow from device gallery</li>
+                <li>Organized document library for quick access and sharing</li>
+                <li>Clean, distraction-free mobile interface engineered in Flutter</li>
+              </ul>
+            </div>
+
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used in DocVault">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>PDF Generation</li>
+                <li>File Management</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-secondary" href="https://github.com/rabia32pk-glitch" target="_blank" rel="noopener noreferrer">
+                  <span>See Code on GitHub</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAPABILITIES & STACK ===== -->
+    <section id="capabilities" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / CAPABILITIES &amp; STACK</span>
+          <h2>How I architect and build mobile products.</h2>
+        </div>
+
+        <div class="capabilities-split">
+          <div class="deliverables-stack reveal">
+            <article class="deliverable-row">
+              <div class="deliverable-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                </svg>
+              </div>
+              <div>
+                <h3>Clean Architecture Apps</h3>
+                <p>Modular Android &amp; iOS codebases separating UI widgets, state management, and domain/data layers for long-term maintainability.</p>
+              </div>
+            </article>
+
+            <article class="deliverable-row">
+              <div class="deliverable-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+                  <path d="M12 18h.01"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Adaptive UI &amp; RTL Localization</h3>
+                <p>Pixel-accurate responsive layouts supporting bilingual Urdu (RTL) and English (LTR) typography with smooth interaction states.</p>
+              </div>
+            </article>
+
+            <article class="deliverable-row">
+              <div class="deliverable-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L3 7l9 5 9-5-9-5z"></path>
+                  <path d="M3 12l9 5 9-5"></path>
+                  <path d="M3 17l9 5 9-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Firebase Cloud Integration</h3>
+                <p>Real-time databases, structured data sync, and dependable backend integration designed for fast, responsive mobile apps.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="toolkit-matrix reveal">
+            <div class="toolkit-card">
+              <h3>Mobile Engineering</h3>
+              <ul class="tag-list">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Responsive UI</li>
+                <li>State Management</li>
+              </ul>
+            </div>
+
+            <div class="toolkit-card">
+              <h3>Backend &amp; Architecture</h3>
+              <ul class="tag-list">
+                <li>Firebase</li>
+                <li>Real-time Database</li>
+                <li>Clean Architecture</li>
+              </ul>
+            </div>
+
+            <div class="toolkit-card">
+              <h3>Tools &amp; Workflow</h3>
+              <ul class="tag-list">
+                <li>Android Studio</li>
+                <li>VS Code</li>
+                <li>GitHub</li>
+              </ul>
+            </div>
+
+            <div class="toolkit-card">
+              <h3>Languages</h3>
+              <ul class="tag-list">
+                <li>Urdu — Native</li>
+                <li>English — Upper Intermediate</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== JOURNEY (EXPERIENCE & EDUCATION) ===== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / EXPERIENCE &amp; EDUCATION</span>
+          <h2>Engineering journey &amp; academic background.</h2>
+          <p class="section-desc">
+            Currently pursuing a <strong>BS in Computer Science</strong> at the University of Sahiwal alongside real-world mobile development experience.
+          </p>
+        </div>
+
+        <div class="exp-edu-grid">
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <span>Professional Experience</span>
+            </h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-header">
+                  <h4>Flutter Developer</h4>
+                  <span class="timeline-period">6 Months</span>
+                </div>
+                <p class="timeline-org">6 Months Experience with Innovexa Technologies</p>
+                <ul class="timeline-bullets">
+                  <li>Contributed to real-world cross-platform mobile applications using Flutter and Dart.</li>
+                  <li>Built responsive, user-friendly interfaces and integrated Firebase for backend services and real-time database management.</li>
+                  <li>Applied modern state management and clean coding practices to keep apps fast and maintainable.</li>
+                </ul>
+                <ul class="tag-list compact">
+                  <li>Flutter</li>
+                  <li>Dart</li>
+                  <li>Firebase</li>
+                  <li>State Management</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="timeline-col reveal">
+            <h3 class="col-heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Education</span>
+            </h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-header">
+                  <h4>BS Computer Science</h4>
+                  <span class="timeline-period">In Progress</span>
+                </div>
+                <p class="timeline-org">University of Sahiwal</p>
+                <p class="timeline-note">Core computer science foundations, software engineering principles, and mobile application development.</p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-header">
+                  <h4>Intermediate in Computer &amp; Information Sciences (ICS)</h4>
+                  <span class="timeline-period">2023–2025</span>
+                </div>
+                <p class="timeline-org">Punjab College, Pakpattan</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-intro">
+            <span class="section-index light">04 / GET IN TOUCH</span>
+            <h2>Let’s collaborate on your next mobile app.</h2>
+            <p>
+              Open to Flutter developer roles, internships, and freelance mobile projects. Based in Pakpattan, Pakistan — available for remote collaboration worldwide.
+            </p>
+            <div class="contact-cta-row">
+              <a class="btn btn-amber" href="mailto:rabia32pk@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Email Me</span>
+              </a>
+              <button class="btn btn-glass" id="copy-email-btn" type="button" data-email="rabia32pk@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label">Copy Email</span>
+              </button>
+              <a class="btn btn-glass" href="cv/Rabia_Rani_CV.pdf" download="Rabia_Rani_CV.pdf">Download CV</a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <a class="contact-item" href="mailto:rabia32pk@gmail.com">
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-value">rabia32pk@gmail.com</span>
+            </a>
+            <a class="contact-item" href="tel:+923272290001">
+              <span class="contact-item-label">Phone / WhatsApp</span>
+              <span class="contact-item-value">+92 327 2290001</span>
+            </a>
+            <a class="contact-item" href="https://github.com/rabia32pk-glitch" target="_blank" rel="noopener noreferrer">
+              <span class="contact-item-label">GitHub</span>
+              <span class="contact-item-value">github.com/rabia32pk-glitch</span>
+            </a>
+            <div class="contact-item static">
+              <span class="contact-item-label">Location</span>
+              <span class="contact-item-value">Pakpattan, Pakistan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">RR</span>
+        <span>© <span id="yr"></span> Rabia Rani. Built with precision.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/rabia32pk-glitch" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
